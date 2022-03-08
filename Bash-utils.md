@@ -11,8 +11,8 @@ $ git grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
 
 ```
 ARRAY_VAR_NAME=()
-ARRAY_VAR_NAME+=("first item", "second item")
-ARRAY_VAR_NAME+=("third item", "fourth item")
+ARRAY_VAR_NAME+=("first item" "second item")
+ARRAY_VAR_NAME+=("third item" "fourth item")
 
 JOIN_STRINGS=$(printf)
 
