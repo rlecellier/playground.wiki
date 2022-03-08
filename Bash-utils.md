@@ -1,7 +1,7 @@
 ## Too many times googling commands
 
 ### recursive sed replace
-```
+```shell
 $ git grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
 ```
 
@@ -9,7 +9,7 @@ $ git grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
 
 ### Array
 
-```
+```shell
 ARRAY_VAR_NAME=()
 ARRAY_VAR_NAME+=("first item" "second item")
 ARRAY_VAR_NAME+=("third item" "fourth item")
