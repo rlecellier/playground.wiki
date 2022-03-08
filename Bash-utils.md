@@ -2,5 +2,5 @@
 
 ## recursive sed replace
 ```
-$ grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
+$ git grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
 ```
