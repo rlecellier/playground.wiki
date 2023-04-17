@@ -19,3 +19,18 @@ JOIN_STRINGS=$(printf)
 SEPARATOR=','
 JOIN_STRING=$(printf "$SEPARATOR%s" "${ARRAY_VAR_NAME[@]}")
 ```
+
+## directory rights
+
+```sh
+
+# project root
+find . -type d | grep -v .git/ | grep -v bin/ | xargs chmod 775 # rwxrwxr-x
+find . -type f | grep -v .git/ | grep -v bin/ | xargs chmod 664 # rw-rw-r--
+# bin
+find bin -type f | xargs chmod 775
+# .git/
+find .git -type d | xargs chmod 755
+find .git/objects -type f | xargs chmod 444
+find .git -type f | grep -v .git/objects/ | xargs chmod 644
+```
