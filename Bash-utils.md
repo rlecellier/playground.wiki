@@ -5,6 +5,11 @@
 $ git grep -rl oldtext . | xargs sed -i 's/oldtext/newtext/g'
 ```
 
+## dash-case to camelCase example
+```sh
+git grep -rl "r-color('\([^\)]*\)-\([^\)]*\)')" . | xargs sed -i "s/r-color(\([^\)]*\)-\([^\)]*\))/r-color(\1\u\2)/g"
+```
+
 ## Bash memo
 
 ### Array
